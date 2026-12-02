@@ -6,6 +6,18 @@ A research prototype that turns case-study text into a small knowledge graph, th
 ![Python: 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![Status: research prototype](https://img.shields.io/badge/status-research%20prototype-orange.svg)
 
+## Retrieved subgraphs
+
+`QuerySubgraphExplorer` returns the neighbourhood of a seed entity. The pictures below come from the invented Northwind Chill graph. Greyed nodes fall outside the retrieved subgraph. The seed has the thick outline.
+
+![Subgraph around Northwind Chill at one hop and two hops](docs/images/subgraph-hops.png)
+
+Personalized PageRank from the same seed ranks the nearby nodes. Node size and the number inside show the score.
+
+![Personalized PageRank scores from Northwind Chill](docs/images/subgraph-pagerank.png)
+
+Regenerate both with `pip install -e ".[viz]"` and `python examples/render_subgraphs.py`.
+
 > **Read [Limitations](#limitations) before you use any output.** Much of the synthesis step is rules and templates. Some report text is fixed and does not come from your data.
 
 ## Why
@@ -97,18 +109,6 @@ It runs six steps:
 The demo builds its graph by hand. It does not show automatic graph construction from text. Step 6 shows a fixed template (see [Limitations](#limitations)). The demo does not call the dossier synthesiser, because that step adds fixed text.
 
 See the source in [examples/synthetic_demo.py](examples/synthetic_demo.py).
-
-### Retrieved subgraphs
-
-`QuerySubgraphExplorer` returns the neighbourhood of a seed entity. The pictures below come from the invented Northwind Chill graph. Greyed nodes fall outside the retrieved subgraph. The seed has the thick outline.
-
-![Subgraph around Northwind Chill at one hop and two hops](docs/images/subgraph-hops.png)
-
-Personalized PageRank from the same seed ranks the nearby nodes. Node size and the number inside show the score.
-
-![Personalized PageRank scores from Northwind Chill](docs/images/subgraph-pagerank.png)
-
-Regenerate both with `pip install -e ".[viz]"` and `python examples/render_subgraphs.py`.
 
 ## CLI reference
 
