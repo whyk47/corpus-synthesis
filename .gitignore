@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.env.*
+!.env.example
+.venv/
+env/
+venv/
+ENV/
+
+# Embedded Graph Database local data
+.kuzu/
+kuzu_data/
+*.db
+*.db-wal
+*.db-shm
+
+# Local cache & temporary files
+.pytest_cache/
+scratchpad/
+*.log
+
+# Large binary extractions (keep code & scripts)
+extractions/
+
+# Packaging
+*.egg-info/
+build/
+dist/
