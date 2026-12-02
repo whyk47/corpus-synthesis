@@ -139,7 +139,7 @@ class TestHelpers(unittest.TestCase):
         )
 
     def test_resolve_source_path_relative_and_absolute(self):
-        abs_path = Path("C:/data/x.pdf")
+        abs_path = Path(tempfile.gettempdir()).resolve() / "data" / "x.pdf"
         self.assertEqual(extractor.resolve_source_path(str(abs_path)), abs_path)
         rel = extractor.resolve_source_path("casing\\a\\b.pdf")
         self.assertTrue(rel.is_absolute())
