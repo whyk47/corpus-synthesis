@@ -98,6 +98,18 @@ The demo builds its graph by hand. It does not show automatic graph construction
 
 See the source in [examples/synthetic_demo.py](examples/synthetic_demo.py).
 
+### Retrieved subgraphs
+
+`QuerySubgraphExplorer` returns the neighbourhood of a seed entity. The pictures below come from the invented Northwind Chill graph. Greyed nodes fall outside the retrieved subgraph. The seed has the thick outline.
+
+![Subgraph around Northwind Chill at one hop and two hops](docs/images/subgraph-hops.png)
+
+Personalized PageRank from the same seed ranks the nearby nodes. Node size and the number inside show the score.
+
+![Personalized PageRank scores from Northwind Chill](docs/images/subgraph-pagerank.png)
+
+Regenerate both with `pip install -e ".[viz]"` and `python examples/render_subgraphs.py`.
+
 ## CLI reference
 
 Run `corpus-synthesis <command>` or `python -m corpus_synthesis <command>`. The global `--db PATH` option goes **before** the command. Use `--help` on any command for its options.

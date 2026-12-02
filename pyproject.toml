@@ -24,6 +24,7 @@ dependencies = [
 
 [project.optional-dependencies]
 pdf = ["pdfplumber>=0.10"]
+viz = ["matplotlib>=3.7"]
 dev = ["pytest>=8", "reportlab>=4"]
 
 [project.scripts]
